@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "math": {
+      "command": "/Users/max/miniforge3/envs/reaper-agents/bin/python",
+      "args": [
+        "/Users/max/repos/ReaperController/math-mcp/math_server.py"
+      ]
+    }
+  }
+}
