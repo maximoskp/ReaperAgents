@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "midi": {
+      "command": "/Users/max/miniforge3/envs/reaper-agents/bin/python",
+      "args": [
+        "/Users/max/repos/reaper-daemon/reaper_midi_mcp.py"
+      ]
+    }
+  }
+}

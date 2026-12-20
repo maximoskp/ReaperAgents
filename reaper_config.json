@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "reaper-daemon": {
-      "command": "python",
-      "args": ["/Users/max/repos/reaper-daemon/reaper_mcp.py"]
-    }
-  }
-}
