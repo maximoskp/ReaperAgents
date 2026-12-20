@@ -12,7 +12,7 @@ The system has been tested with Ollama models; especially effective in the below
 
 ## MCP
 
-The project uses `reaper-daemon` MCP and especially the `reaper_midi_mcp.py` currently available in this (fork)[https://github.com/maximoskp/reaper-daemon] of the (original)[https://github.com/wretcher207/reaper-daemon] repository.
+The project uses `reaper-daemon` MCP and especially the `reaper_midi_mcp.py` currently available in this [fork](https://github.com/maximoskp/reaper-daemon) of the [original](https://github.com/wretcher207/reaper-daemon) repository.
 
 To include this server, a configuration JSON is necessary, as follows:
 
