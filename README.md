@@ -16,21 +16,21 @@ For example, the system is able to carry out effectively (using Qwen3:8b, and mo
 
 It can also carry out more elaborate combinations of tasks, e.g.:
 
-- User: `Can you please add a new midi track and generate eight notes with random pitches between 60 and 72 at the first eight beats, with 1 beat duration and random velocities between 80 and 120?`
+- **User**: `Can you please add a new midi track and generate eight notes with random pitches between 60 and 72 at the first eight beats, with 1 beat duration and random velocities between 80 and 120?`
 
-- System: `[Creates notes]`
+- **System**: `[Creates notes]`
 
-- User: `Can you please change the notes that don't belong to the C major scale, with their closest ones that belong to C major? Avoid repetitions.`.
+- **User**: `Can you please change the notes that don't belong to the C major scale, with their closest ones that belong to C major? Avoid repetitions.`.
 
-- System: `[If it is impossible to avoid repetitions and move out-of-C major notes to C major ones, it reports it. Else performs the task.]`
+- **System**: `[If it is impossible to avoid repetitions and move out-of-C major notes to C major ones, it reports it. Else performs the task.]`
 
-- User: `If it is impossible to move to closest notes and avoid repetitions, please let go of the constraint to move to the closes note, but keep the constraint to avoid repetitions.`
+- **User**: `If it is impossible to move to closest notes and avoid repetitions, please let go of the constraint to move to the closes note, but keep the constraint to avoid repetitions.`
 
-- System: `[Moves notes correctly]`
+- **System**: `[Moves notes correctly]`
 
--User: `Can you please add a new track and harmonize this melody with four equally-distant Western-style three-voice chords?`
+- **User**: `Can you please add a new track and harmonize this melody with four equally-distant Western-style three-voice chords?`
 
-- System: `[Performs task]`
+- **System**: `[Performs task]`
 
 # How to setup
 
@@ -82,7 +82,7 @@ Cataloguing some models and their effectiveness:
 `ollmcp --model ilsp/llama-krikri-8b-instruct:latest --servers-json ./reaper_midi_config.json`
 `ollmcp --model llama3.2:3b --servers-json ./reaper_midi_config.json`
 
-### Ollmpc commands
+## Useful Ollmpc commands
 
 - `/t`: Toggle available tools.
 - `/ste`: Show tool execution.
