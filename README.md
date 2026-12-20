@@ -3,7 +3,7 @@
 An approach to develope MCP-enabled LLMs and agents for controlling the Reaper DAW.
 - Currently the focus is to provide agents visibility and control of **MIDI notes and tracks**. Audio will be added in the future. 
 - For this to work, you have to have **a project open in Reaper DAW**, which the LLM/agent will see and interact with.
-- Since this project is in an experimental state, please **do not run it on a project you care about**, because model behavior's can be unpredictable!
+- Since this project is in an experimental state, please **do not run it on a project you care about**, because model system can be unpredictable!
 
 To run, the setup includes an LLM (Ollama for local), an MCP (fork of `reaper-daemon`) and a framework for running the model using an MCP (e.g., Ollmcp) or agents (e.g., Deep Agents).
 
