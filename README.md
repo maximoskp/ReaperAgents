@@ -4,7 +4,7 @@ Local-first approach for developing an MCP and agents for controlling MIDI notes
 
 It includes a quick tutorial with a simple Match MCP for getting one's feet wet with basic concepts on MCP and LLM tool calling.
 
-# Dependencies
+# How to setup
 
 ## LLMs
 
