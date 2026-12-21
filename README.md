@@ -70,7 +70,7 @@ See `reaper-midi-mcp/reaper_midi_config.json`.
 
 Please see instructinos online on how to setup Ollmcp. The system has been tested when loaded with the Ollama model of choice and the MCP configuration JSON as follows:
 
-`ollmcp --model qwen3:8b --servers-json /Path/To/reaper_config.json`
+`ollmcp --model qwen3:8b --servers-json /Path/To/reaper_midi_config.json`
 
 Cataloguing some models and their effectiveness:
 
